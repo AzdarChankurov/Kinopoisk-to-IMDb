@@ -2,7 +2,7 @@
 
 # Transfer Kinopoisk ratings and watchlists to IMDb
 
-[Русский](README.md) · [Download ZIP](https://github.com/AzdarChankurov/Kinopoisk-to-IMDb/archive/refs/heads/main.zip) · [Releases](https://github.com/AzdarChankurov/Kinopoisk-to-IMDb/releases) · [Issues](https://github.com/AzdarChankurov/Kinopoisk-to-IMDb/issues)
+[Русский](README.md) · [Download ZIP](https://github.com/AzdarChankurov/Kinopoisk-to-IMDb/archive/refs/heads/main.zip) · [Releases](https://github.com/AzdarChankurov/Kinopoisk-to-IMDb/releases) · [Issues](https://github.com/AzdarChankurov/Kinopoisk-to-IMDb/issues) · [License](LICENSE)
 
 This Windows tool copies movie and TV series ratings and the **Буду смотреть** list from your Kinopoisk profile to your IMDb account. You sign in through the websites in a separate browser window. The console prompts are in Russian and the commands are in English.
 
@@ -47,3 +47,7 @@ Local browser sessions, reports and overrides live under `%LOCALAPPDATA%\Kinopoi
 The tool requests a general ID table from Wikidata without sending your library. Use `--no-catalog` to disable the table. Fallback searches send individual titles to IMDb. Review uncertain matches and check for remakes, different release years and TV adaptations.
 
 This independent project relies on the visible interfaces of both services. Site changes can interrupt a transfer. See the [contribution guide](CONTRIBUTING.md) to report an issue or run the offline tests.
+
+## License
+
+This project is licensed under the [GNU Affero General Public License, version 3 only](LICENSE) (`AGPL-3.0-only`).

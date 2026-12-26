@@ -2,7 +2,7 @@
 
 # Перенос оценок и списка «Буду смотреть» из Кинопоиска в IMDb
 
-[English](README.en.md) · [Скачать ZIP](https://github.com/AzdarChankurov/Kinopoisk-to-IMDb/archive/refs/heads/main.zip) · [Версии](https://github.com/AzdarChankurov/Kinopoisk-to-IMDb/releases) · [Сообщить об ошибке](https://github.com/AzdarChankurov/Kinopoisk-to-IMDb/issues/new)
+[English](README.en.md) · [Скачать ZIP](https://github.com/AzdarChankurov/Kinopoisk-to-IMDb/archive/refs/heads/main.zip) · [Версии](https://github.com/AzdarChankurov/Kinopoisk-to-IMDb/releases) · [Сообщить об ошибке](https://github.com/AzdarChankurov/Kinopoisk-to-IMDb/issues/new) · [Лицензия](LICENSE)
 
 ![Windows 10 и 11](https://img.shields.io/badge/Windows-10%20%7C%2011-146ec2) ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-35688d) [![Тесты](https://github.com/AzdarChankurov/Kinopoisk-to-IMDb/actions/workflows/tests.yml/badge.svg)](https://github.com/AzdarChankurov/Kinopoisk-to-IMDb/actions/workflows/tests.yml)
 
@@ -94,3 +94,7 @@ python kinopoisk_imdb.py --profile second check-watchlist --no-catalog
 [Как проверить изменения и сообщить об ошибке](CONTRIBUTING.md) · [Тесты](test_importer.py) · [Исходный код](kinopoisk_imdb.py)
 
 Независимый проект. Интерфейсы Кинопоиска и IMDb могут измениться. Автоматические тесты проверяют логику на вымышленных данных и не подтверждают работу каждого варианта интерфейса сайтов.
+
+## Лицензия
+
+Проект распространяется на условиях [GNU Affero General Public License версии 3](LICENSE) (`AGPL-3.0-only`).
