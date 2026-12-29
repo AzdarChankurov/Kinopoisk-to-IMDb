@@ -5,6 +5,11 @@ results/
 *watchlist/
 *_results/
 *.csv
+!/wikidata-film-ids.csv
+library.json
+backup.json
+ratings-cache.json
+wikidata-retry*.txt
 *.tsv
 *.log
 *.tmp
